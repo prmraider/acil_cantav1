@@ -45,6 +45,7 @@ class EkgRehberiSayfasi extends StatelessWidget {
   Widget build(BuildContext context) {
     return DefaultTabController(
       length: 2,
+      initialIndex: 1,
       child: Scaffold(
         backgroundColor: const Color(0xFF121212),
         appBar: AppBar(
